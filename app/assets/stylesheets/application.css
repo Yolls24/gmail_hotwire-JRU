@@ -1,0 +1,38 @@
+/* ===============================
+   Animation d’apparition du détail
+   =============================== */
+   .fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* ===============================
+     Animation du toggle lu/non lu
+     =============================== */
+  .flash-toggle {
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  /* ===============================
+     Hover animé sur les messages
+     =============================== */
+  .list-group-item-action {
+    transition: background-color 0.2s, transform 0.2s;
+  }
+  
+  .list-group-item-action:hover {
+    background-color: #e9ecef;
+    transform: translateX(3px);
+  }
+  
+  /* ===============================
+     Optionnel : légère transition pour le texte
+     =============================== */
+  .list-group-item-action p {
+    transition: color 0.3s;
+  }
+  

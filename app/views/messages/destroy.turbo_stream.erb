@@ -1,0 +1,4 @@
+<%= turbo_stream.remove dom_id(@message) %>
+<%= turbo_stream.replace "message_detail" do %>
+  <div class="card p-4 text-center text-muted">Sélectionnez un email</div>
+<% end %>

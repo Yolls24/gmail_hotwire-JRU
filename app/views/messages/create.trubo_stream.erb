@@ -1,0 +1,2 @@
+<%= turbo_stream.prepend "messages_list", partial: "message", locals: { message: Message.first } %>
+<%= turbo_stream.replace "message_detail", partial: "detail", locals: { message: Message.first } %>

@@ -1,0 +1,39 @@
+<div id="message_<%= message.id %>" 
+     class="list-group-item list-group-item-action d-flex justify-content-between align-items-center 
+            <%= 'bg-light' unless message.read %> 
+            <%= 'bg-primary text-white' if turbo_frame_request? && params[:id].to_i == message.id %> 
+            rounded mb-1 flash-toggle"
+     style="cursor: pointer;">
+
+  <div>
+    <%= link_to message.object, message_path(message), data: { turbo_frame: "message_detail" }, class: "text-decoration-none fw-bold" %>
+    <p class="mb-0 text-truncate" style="max-width: 180px; font-size: 0.9rem; color: <%= message.read ? '#555' : '#000' %>;"><%= message.body %></p>
+  </div>
+  <div class="btn-group">
+    <%= button_to toggle_read_message_path(message), method: :patch, data: { turbo_frame: "message_#{message.id}" }, class: "btn btn-sm btn-outline-primary d-flex align-items-center" do %>
+      <% if message.read %>
+        <i class="bi bi-check-circle-fill me-1"></i> Lu
+      <% else %>
+        <i class="bi bi-circle me-1"></i> Non lu
+      <% end %>
+    <% end %>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
